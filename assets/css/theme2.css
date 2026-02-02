@@ -1,0 +1,802 @@
+/* Caveat brush */
+@import url("https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap");
+/* Poppins */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+/* Poor story */
+@import url("https://fonts.googleapis.com/css2?family=Poor+Story&display=swap");
+
+@media (max-width: 480px) {
+    body {
+        background-image: url("../images/dinosaur-pattern.jpg");
+        background-repeat: repeat;
+        margin: 0%;
+    }
+
+    #header {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: .5vw;
+    }
+
+    #header h1 {
+        font-family: "Caveat Brush", serif;
+        color: #f2fff7;
+        font-size: 3.2rem;
+        font-weight: 100;
+        text-align: center;
+        text-transform: capitalize;
+    }
+
+    #header::after {
+        content: "";
+        display: block;
+        height: 10vh;
+        width: 10vh;
+        background-image: url("../images/cute-green-dinosaur.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+        margin-top: 3vh;
+    }
+
+    #login {
+        background-color: rgb(186, 204, 193, .80);
+        padding: .5em;
+        border-radius: 20px;
+    }
+
+    #login h2 {
+        font-family: "Poppins", serif;
+        color: white;
+        padding: .6em;
+        margin: 0%;
+        font-size: 2rem;
+        display: flex;
+        flex-direction: row;
+        gap: .5vw;
+    }
+
+    #login h2::after {
+        content: "";
+        display: block;
+        height: 10vh;
+        width: 10vh;
+        background-image: url("../images/green-baby-dinosaur.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+    }
+
+
+    #login form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1em;
+    }
+
+    #login form label {
+        font-family: "Poppins", serif;
+        color: white;
+        display: block;
+        padding: .5em;
+    }
+
+    #login form input,
+    #login form select {
+        border: none;
+        border-radius: 20px;
+        padding: .5em;
+        background-color: #516953;
+        color: #cee4d4;
+        width: 80vw;
+        box-sizing: border-box;
+    }
+
+    #login form select {
+        cursor: pointer;
+    }
+
+
+    #login form input::placeholder {
+        font-family: "Poppins", serif;
+        color: #cee4d4;
+        padding: .5em;
+    }
+
+    #login form input:focus,
+    #login form select:focus {
+        font-family: "Poppins", serif;
+        outline: none;
+    }
+
+    #login form input:valid,
+    #login form select:valid {
+        font-family: "Poppins", serif;
+    }
+
+    .login-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .login-button button {
+        font-family: "Poppins", serif;
+        background-color: transparent;
+        color: white;
+        border-color: white;
+        border-radius: 20px;
+        padding: .3em 1em;
+        border-style: solid;
+        cursor: pointer;
+        margin: 1em;
+    }
+
+    #info-bar {
+        font-family: "Poppins", serif;
+        width: 80vw;
+        height: 12vh;
+        background-color: rgb(186, 204, 193, .20);
+        position: sticky;
+        border-radius: 40px;
+        top: 85vh;
+        margin: auto;
+        backdrop-filter: blur(10px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 1rem;
+        margin: auto;
+    }
+
+    #info-bar::after {
+        content: "";
+        display: block;
+        height: 13vh;
+        width: 13vh;
+        background-image: url("../images/green-pterodactyl.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+        margin-top: 5vh;
+    }
+
+    #calc {
+        background-color: rgb(186, 204, 193, .80);
+        padding: .5em;
+        border-radius: 20px;
+        display: grid;
+        grid-template-rows: 20vh 1fr;
+        grid-template-columns: 90vw;
+        grid-template-areas: "c-r" "c-s";
+        gap: 1em;
+        align-items: center;
+        justify-content: center;
+        padding-bottom: 17vh;
+    }
+
+    .calc-result {
+        background-color: rgb(81, 105, 83, .80);
+        width: 90vw;
+        height: 15vh;
+        border-radius: 20px;
+        grid-area: c-r;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-evenly;
+        margin: auto;
+    }
+
+    .calc-result input {
+        font-family: "Poor Story", serif;
+        color: white;
+        border-radius: 20px;
+        font-size: 2rem;
+        height: 10vh;
+        background-color: rgb(186, 204, 193, .80);
+        text-wrap: nowrap;
+        width: 55vw;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        border: none;
+    }
+
+    .calc-result input:focus {
+        outline: none;
+        text-align: center;
+    }
+
+    .calc-result-button button {
+        font-family: "Poppins", serif;
+        color: white;
+        border: none;
+        border-radius: 15px;
+        background-color: rgb(186, 204, 193, .80);
+        padding: 2vh;
+        font-size: 1rem;
+        cursor: pointer;
+    }
+
+    .calc-signs {
+        display: flex;
+        flex-direction: row;
+        gap: 1em;
+        align-items: center;
+        justify-content: space-evenly;
+        grid-area: c-s;
+    }
+
+    .calc-numbers {
+        display: grid;
+        grid-template-rows: repeat(4, 15vw);
+        grid-template-columns: repeat(3, 15vw);
+        gap: .5em;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .calc-numbers div,
+    .calc-operators div {
+        font-family: "Poor Story", serif;
+        color: white;
+        background-color: rgb(81, 105, 83, .80);
+        font-size: 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 15px;
+        width: 15vw;
+        height: 15vw;
+        padding: 0%;
+    }
+
+    .calc-numbers div:hover,
+    .calc-operators div:hover {
+        cursor: pointer;
+    }
+
+    .calc-operators {
+        display: grid;
+        grid-template-rows: repeat(3, 15vw);
+        grid-template-columns: repeat(2, 15vw);
+        gap: .5em;
+    }
+
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+    body {
+        background-image: url("../images/dinosaur-pattern.jpg");
+        background-repeat: repeat;
+        margin: 0%;
+    }
+
+    #header {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: .5vw;
+    }
+
+    #header h1 {
+        font-family: "Caveat Brush", serif;
+        color: #f2fff7;
+        font-size: 4.5rem;
+        font-weight: 100;
+        text-align: center;
+        text-transform: capitalize;
+    }
+
+    #header::after {
+        content: "";
+        display: block;
+        height: 12vh;
+        width: 12vh;
+        background-image: url("../images/cute-green-dinosaur.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+        margin-top: 5vh;
+    }
+
+    #login {
+        background-color: rgb(186, 204, 193, .80);
+        padding: 1em;
+        margin: 0% 2em;
+        margin-bottom: 2em;
+        border-radius: 20px;
+    }
+
+    #login h2 {
+        font-family: "Poppins", serif;
+        color: white;
+        padding: 1em;
+        margin: 0%;
+        font-size: 2rem;
+        display: flex;
+        flex-direction: row;
+        gap: .5vw;
+    }
+
+    #login h2::after {
+        content: "";
+        display: block;
+        height: 10vh;
+        width: 10vh;
+        background-image: url("../images/green-baby-dinosaur.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+    }
+
+
+    #login form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1em;
+    }
+
+    #login form label {
+        font-family: "Poppins", serif;
+        color: white;
+        display: block;
+        padding: 1em;
+    }
+
+    #login form input,
+    #login form select {
+        border: none;
+        border-radius: 20px;
+        padding: .5em;
+        background-color: #516953;
+        color: #cee4d4;
+        width: 65vw;
+        box-sizing: border-box;
+    }
+
+    #login form select {
+        cursor: pointer;
+    }
+
+    #login form input::placeholder {
+        font-family: "Poppins", serif;
+        color: #cee4d4;
+        padding: .5em;
+    }
+
+    #login form input:focus,
+    #login form select:focus {
+        font-family: "Poppins", serif;
+        outline: none;
+    }
+
+    #login form input:valid,
+    #login form select:valid {
+        font-family: "Poppins", serif;
+    }
+
+    .login-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .login-button button {
+        font-family: "Poppins", serif;
+        background-color: transparent;
+        color: white;
+        border-color: white;
+        border-radius: 20px;
+        padding: .5em 1em;
+        border-style: solid;
+        cursor: pointer;
+        margin: 2em;
+    }
+
+    #info-bar {
+        font-family: "Poppins", serif;
+        width: 80vw;
+        height: 15vh;
+        background-color: rgb(186, 204, 193, .20);
+        position: sticky;
+        border-radius: 40px;
+        top: 82vh;
+        margin: auto;
+        backdrop-filter: blur(10px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 1.2rem;
+    }
+
+    #info-bar::after {
+        content: "";
+        display: block;
+        height: 13vh;
+        width: 13vh;
+        background-image: url("../images/green-pterodactyl.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+        margin-top: 5vh;
+    }
+
+    #calc {
+        background-color: rgb(186, 204, 193, .80);
+        padding: 1em;
+        margin: 2em;
+        border-radius: 20px;
+        display: grid;
+        grid-template-rows: 20vh 1fr;
+        grid-template-columns: 80vw;
+        grid-template-areas: "c-r" "c-s";
+        gap: 3em;
+        justify-content: center;
+        padding-bottom: 20vh;
+    }
+
+    .calc-result {
+        background-color: rgb(81, 105, 83, .80);
+        width: 80vw;
+        height: 15vh;
+        border-radius: 20px;
+        grid-area: c-r;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-evenly;
+        margin: auto;
+    }
+
+    .calc-result input {
+        font-family: "Poor Story", serif;
+        color: white;
+        border-radius: 20px;
+        font-size: 3rem;
+        height: 10vh;
+        background-color: rgb(186, 204, 193, .80);
+        text-wrap: nowrap;
+        width: 55vw;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        border: none;
+    }
+
+    .calc-result input:focus {
+        outline: none;
+        text-align: center;
+    }
+
+    .calc-result-button button {
+        font-family: "Poppins", serif;
+        color: white;
+        border: none;
+        border-radius: 15px;
+        background-color: rgb(186, 204, 193, .80);
+        padding: 2vh;
+        font-size: 1rem;
+        cursor: pointer;
+    }
+
+    .calc-signs {
+        display: flex;
+        flex-direction: row;
+        gap: 2em;
+        align-items: center;
+        justify-content: space-evenly;
+        grid-area: c-s;
+    }
+
+    .calc-numbers {
+        display: grid;
+        grid-template-rows: repeat(4, 10vw);
+        grid-template-columns: repeat(3, 10vw);
+        gap: 2em;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .calc-numbers div,
+    .calc-operators div {
+        font-family: "Poor Story", serif;
+        color: white;
+        background-color: rgb(81, 105, 83, .80);
+        font-size: 3rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 20px;
+        width: 10vw;
+        height: 10vw;
+    }
+
+    .calc-numbers div:hover,
+    .calc-operators div:hover {
+        cursor: pointer;
+    }
+
+    .calc-operators {
+        display: grid;
+        grid-template-rows: repeat(3, 10vw);
+        grid-template-columns: repeat(2, 10vw);
+        gap: 2em;
+    }
+}
+
+@media (min-width: 769px) {
+    body {
+        background-image: url("../images/dinosaur-pattern.jpg");
+        background-repeat: repeat;
+        margin: 0%;
+    }
+
+    #header {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: .5vw;
+    }
+
+    #header h1 {
+        font-family: "Caveat Brush", serif;
+        color: #f2fff7;
+        font-size: 5rem;
+        font-weight: 100;
+        text-align: center;
+        text-transform: capitalize;
+    }
+
+    #header::after {
+        content: "";
+        display: block;
+        height: 15vh;
+        width: 15vh;
+        background-image: url("../images/cute-green-dinosaur.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+        margin-top: 5vh;
+    }
+
+    #login {
+        background-color: rgb(186, 204, 193, .80);
+        padding: 2em;
+        margin: 0% 3em;
+        margin-bottom: 3em;
+        border-radius: 20px;
+    }
+
+
+    #login h2 {
+        font-family: "Poppins", serif;
+        color: white;
+        padding: 1em;
+        margin: 0%;
+        font-size: 2rem;
+        position: relative;
+        display: flex;
+        flex-direction: row;
+        gap: .5vw;
+    }
+
+    #login h2::after {
+        content: "";
+        display: block;
+        height: 12vh;
+        width: 12vh;
+        background-image: url("../images/green-baby-dinosaur.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+    }
+
+    #login form {
+        display: grid;
+        grid-template-rows: repeat(2, 1fr);
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas: "name age theme" ". lg .";
+        align-items: center;
+        justify-content: center;
+        gap: 1em;
+    }
+
+    #login form label {
+        font-family: "Poppins", serif;
+        color: white;
+        display: block;
+        padding: 1em;
+    }
+
+    #login form input,
+    #login form select {
+        border: none;
+        border-radius: 20px;
+        padding: .5em;
+        background-color: #516953;
+        color: #cee4d4;
+        width: 25vw;
+        box-sizing: border-box;
+    }
+
+    #login form select {
+        cursor: pointer;
+    }
+
+    #login form input::placeholder {
+        font-family: "Poppins", serif;
+        color: #cee4d4;
+        padding: .5em;
+    }
+
+    #login form input:focus,
+    #login form select:focus {
+        font-family: "Poppins", serif;
+        outline: none;
+    }
+
+    #login form input:valid,
+    #login form select:valid {
+        font-family: "Poppins", serif;
+    }
+
+    .login-button {
+        grid-area: lg;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .login-button button {
+        font-family: "Poppins", serif;
+        background-color: transparent;
+        color: white;
+        border-color: white;
+        border-radius: 20px;
+        padding: .3em 1em;
+        border-style: solid;
+        cursor: pointer;
+    }
+
+    #info-bar {
+        font-family: "Poppins", serif;
+        width: 80vw;
+        height: 15vh;
+        background-color: rgb(186, 204, 193, .20);
+        position: sticky;
+        border-radius: 40px;
+        top: 82vh;
+        margin: auto;
+        backdrop-filter: blur(10px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 1.2rem;
+    }
+
+    #info-bar::after {
+        content: "";
+        display: block;
+        height: 15vh;
+        width: 15vh;
+        background-image: url("../images/green-pterodactyl.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+        margin-top: 5vh;
+    }
+
+    #calc {
+        background-color: rgb(186, 204, 193, .80);
+        padding: 3em;
+        margin: 3em;
+        border-radius: 20px;
+        display: grid;
+        grid-template-rows: 20vh 1fr;
+        grid-template-columns: 80vw;
+        grid-template-areas: "c-r" "c-s";
+        gap: 3em;
+        justify-content: center;
+        padding-bottom: 20vh;
+    }
+
+    .calc-result {
+        background-color: rgb(81, 105, 83, .80);
+        width: 80vw;
+        height: 20vh;
+        border-radius: 20px;
+        grid-area: c-r;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-evenly;
+        margin: auto;
+    }
+
+    .calc-result input {
+        font-family: "Poor Story", serif;
+        color: white;
+        border-radius: 20px;
+        font-size: 4rem;
+        height: 15vh;
+        background-color: rgb(186, 204, 193, .80);
+        text-wrap: nowrap;
+        width: 60vw;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        border: none;
+    }
+
+    .calc-result input:focus {
+        outline: none;
+        text-align: center;
+    }
+
+    .calc-result input:valid {
+        text-align: center;
+    }
+
+    .calc-result-button button {
+        font-family: "Poppins", serif;
+        color: white;
+        border: none;
+        border-radius: 15px;
+        background-color: rgb(186, 204, 193, .80);
+        padding: 2vh;
+        /* margin: 0px 3em; */
+        font-size: 1.2rem;
+        cursor: pointer;
+    }
+
+    .calc-signs {
+        display: flex;
+        flex-direction: row;
+        gap: 5em;
+        align-items: center;
+        justify-content: space-evenly;
+        grid-area: c-s;
+    }
+
+    .calc-numbers {
+        display: grid;
+        grid-template-rows: repeat(4, 8vw);
+        grid-template-columns: repeat(3, 8vw);
+        gap: 2em;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .calc-numbers div,
+    .calc-operators div {
+        font-family: "Poor Story", serif;
+        color: white;
+        background-color: rgb(81, 105, 83, .80);
+        font-size: 4rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 20px;
+        width: 8vw;
+        height: 8vw;
+    }
+
+    .calc-numbers div:hover,
+    .calc-operators div:hover {
+        cursor: pointer;
+    }
+
+    .calc-operators {
+        display: grid;
+        grid-template-rows: repeat(3, 8vw);
+        grid-template-columns: repeat(2, 8vw);
+        gap: 2em;
+    }
+}

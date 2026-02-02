@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kid Calc</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="assets/images/kids-math-logo.png">
+
+</head>
+
+<body>
+    <div id="header">
+        <h1>Kid calc</h1>
+    </div>
+    <div id="login">
+        <div class="login-title">
+            <h2>Log in</h2>
+        </div>
+        <form>
+            <div>
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+            </div>
+            <div>
+                <label for="age">Age</label>
+                <input type="date" id="age" value="2018-01-01" min="2015-01-01" max="2022-01-01">
+            </div>
+            <div>
+                <label for="theme-select">Theme</label>
+                <select name="themes" id="theme-select">
+                    <option value="default">--Please choose a theme--</option>
+                    <option value="space">🚀 Space</option>
+                    <option value="dinosaur">🦖 Dinosaur</option>
+                    <option value="princess-palace">👑 Princess palace</option>
+                </select>
+            </div>
+            <div class="login-button">
+                <button>
+                    Login
+                </button>
+            </div>
+        </form>
+    </div>
+    <div id="info-bar">
+        Hello!
+    </div>
+    <div id="calc">
+        <div class="calc-result">
+            <input type="number" required min="3" class="calc-result-field">
+            <div class="calc-result-button"><button>Submit</button></div>
+        </div>
+        <div class="calc-signs">
+            <div class="calc-numbers">
+                <div class="btn-1">1</div>
+                <div class="btn-2">2</div>
+                <div class="btn-3">3</div>
+                <div>4</div>
+                <div>5</div>
+                <div>6</div>
+                <div>7</div>
+                <div>8</div>
+                <div>9</div>
+                <div>0</div>
+            </div>
+            <div class="calc-operators">
+                <div>+</div>
+                <div>&minus;</div>
+                <div>&times;</div>
+                <div>&divide;</div>
+                <div>&lt;</div>
+                <div>&gt;</div>
+                <div>&#61</div>
+            </div>
+        </div>
+    </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const themeSelect = document.querySelector("#theme-select");
+            const themeLinks = {
+                "space": "assets/css/theme1.css",
+                "dinosaur": "assets/css/theme2.css",
+                "princess-palace": "assets/css/theme3.css"
+            };
+            const defaultTheme = "default";
+            const savedTheme = localStorage.getItem("selectedTheme") || defaultTheme;
+
+            themeSelect.value = themeLinks[savedTheme] ? savedTheme : defaultTheme;
+
+            applyTheme(savedTheme);
+
+            themeSelect.addEventListener("change", function () {
+                const selectedTheme = this.value;
+                applyTheme(selectedTheme);
+                localStorage.setItem("selectedTheme", selectedTheme);
+            });
+
+            function applyTheme(theme) {
+                document.querySelectorAll("link[data-theme]").forEach(link => link.remove());
+
+                if (themeLinks[theme]) {
+                    let newThemeLink = document.createElement("link");
+                    newThemeLink.rel = "stylesheet";
+                    newThemeLink.href = themeLinks[theme];
+                    newThemeLink.setAttribute("data-theme", "active-theme");
+                    document.head.appendChild(newThemeLink);
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>
